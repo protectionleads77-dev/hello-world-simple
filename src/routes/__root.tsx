@@ -7,6 +7,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { FloatingCTAs } from "@/components/site/FloatingCTAs";
 import { QuoteProvider, useQuote } from "@/components/site/QuoteModal";
+import { ExitIntentQuote } from "@/components/site/ExitIntentQuote";
 import { VisitorTracker } from "@/lib/visitor-tracking";
 import { SITE } from "@/lib/utils";
 
