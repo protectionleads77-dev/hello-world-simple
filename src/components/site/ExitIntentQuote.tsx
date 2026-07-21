@@ -12,7 +12,7 @@ const SUPPRESS = ["/devis", "/devis-assurance-gratuit", "/leads", "/visitors", "
  * Shown at most once per session, suppressed on conversion pages.
  */
 export function ExitIntentQuote() {
-  const { open, isOpen } = useQuote();
+  const { open } = useQuote();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   React.useEffect(() => {
