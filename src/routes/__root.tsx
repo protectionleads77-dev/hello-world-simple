@@ -71,8 +71,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
       { rel: "apple-touch-icon", href: "/favicon.png" },
+      // Warm connections to third-party origins used on every page.
+      // Fonts (render-blocking) + Google Analytics (deferred but still on the critical path for measurement).
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      { rel: "preconnect", href: "https://www.googletagmanager.com", crossOrigin: "anonymous" },
+      { rel: "dns-prefetch", href: "https://www.google-analytics.com" },
       // Non-blocking font load: media="print" then onload swap to "all". Fallback in <noscript>.
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap", media: "print", onLoad: "this.media='all'" as never },
     ],
