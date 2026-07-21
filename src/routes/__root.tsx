@@ -8,6 +8,7 @@ import { Footer } from "@/components/site/Footer";
 import { FloatingCTAs } from "@/components/site/FloatingCTAs";
 import { QuoteProvider, useQuote } from "@/components/site/QuoteModal";
 import { ExitIntentQuote } from "@/components/site/ExitIntentQuote";
+import { RoutePrefetcher } from "@/components/site/RoutePrefetcher";
 import { VisitorTracker } from "@/lib/visitor-tracking";
 import { SITE } from "@/lib/utils";
 
@@ -198,6 +199,7 @@ function SiteShell() {
       <FloatingCTAs />
       <ExitIntentQuote />
       <VisitorTracker />
+      <RoutePrefetcher />
       <Toaster position="top-center" richColors />
     </>
   );
