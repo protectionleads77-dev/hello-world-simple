@@ -10,13 +10,9 @@ const IDLE_PREFETCH: string[] = [
   "/contact",
 ];
 
-type IdleWindow = Window & {
-  requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
-};
-
 /**
  * Warms route chunks + loader data during browser idle time so the next
- * navigation is instant. Runs once per session, respects Save-Data and
+ * navigation is instant. Runs once per mount, respects Save-Data and
  * slow connections, and skips when the tab is hidden.
  */
 export function RoutePrefetcher() {
@@ -39,15 +35,16 @@ export function RoutePrefetcher() {
       }
     };
 
-    const w = window as IdleWindow;
-    const idle = w.requestIdleCallback;
-    const id = idle ? idle(run, { timeout: 3000 }) : window.setTimeout(run, 1500);
+    const ric = (window as unknown as Record<string, unknown>)["requestIdleCallback"] as
+      | ((cb: () => void, opts?: { timeout: number }) => number)
+      | undefined;
+    const cic = (window as unknown as Record<string, unknown>)["cancelIdleCallback"] as
+      | ((id: number) => void)
+      | undefined;
 
+    const id = ric ? ric(run, { timeout: 3000 }) : window.setTimeout(run, 1500);
     return () => {
-      const cancel = (window as unknown as {
-        cancelIdleCallback?: (i: number) => void;
-      }).cancelIdleCallback;
-      if (idle && cancel) cancel(id);
+      if (ric && cic) cic(id);
       else clearTimeout(id);
     };
   }, [router]);
