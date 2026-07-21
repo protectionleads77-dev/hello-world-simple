@@ -41,9 +41,23 @@ export function ProductLanding({
           </div>
           <div className="relative">
             {typeof image === "string" ? (
-              <img src={image} alt={`${title} — illustration ${title.toLowerCase()} Pro-Tection`} className="rounded-3xl shadow-elegant w-full h-auto" loading="lazy" decoding="async" />
+              <img
+                src={image}
+                alt={`${title} — illustration ${title.toLowerCase()} Pro-Tection`}
+                className="rounded-3xl shadow-elegant w-full h-auto"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+              />
             ) : (
-              <Picture data={image} alt={title} sizes="(max-width: 1024px) 100vw, 50vw" className="rounded-3xl shadow-elegant w-full h-auto" />
+              <Picture
+                data={image}
+                alt={title}
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="rounded-3xl shadow-elegant w-full h-auto"
+                loading="eager"
+                fetchPriority="high"
+              />
             )}
           </div>
         </div>
