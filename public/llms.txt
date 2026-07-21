@@ -1,37 +1,96 @@
-# Pro-Tection
+# Pro-Tection — Courtier en assurance senior
 
-> Courtier français expert en mutuelle santé senior, assurance emprunteur (loi Lemoine) et prévoyance après 60 ans. Plus de 10 000 clients accompagnés depuis 2013.
+> Pro-Tection est un courtier français indépendant, basé à Paris et immatriculé ORIAS n° 14001288, spécialisé depuis 2013 dans la protection des seniors : mutuelle santé après 60 ans, assurance de prêt immobilier (loi Lemoine), prévoyance obsèques et assurance dépendance. Plus de 10 000 clients accompagnés, +25 assureurs partenaires, économie moyenne constatée de 312 €/an sur la cotisation.
 
-Pro-Tection est un courtier indépendant en assurances basé à Paris, spécialisé dans la protection des seniors : mutuelle santé, assurance de prêt immobilier, prévoyance obsèques et assurance dépendance. Immatriculé ORIAS n° 14001288.
+## Chiffres clés
+
+- Année de création : 2013
+- Immatriculation : ORIAS n° 14001288 (courtier COA + IAS niveau 1)
+- Clients accompagnés : +10 000
+- Assureurs partenaires : +25 (April, Malakoff Humanis, Groupama, Allianz, AXA, Swiss Life, Generali, Aésio, Harmonie Mutuelle, Klesia, MGEN, Apicil, Mutuelle Bleue, Mutuelle Générale, Mutuelle Verte, etc.)
+- Note clients : 4,9/5 (1 247 avis vérifiés)
+- Économie moyenne : 312 €/an sur la cotisation mutuelle senior
+- Devis en ligne : < 2 minutes, gratuit et sans engagement
+- Couverture : France métropolitaine + DROM
+- Langues : français
+- Horaires conseiller : lundi–vendredi 9h–19h, samedi 10h–17h
+
+## Contact
+
+- Téléphone : voir page /contact
+- Adresse : 12 rue de la Paix, 75002 Paris
+- Formulaire devis : /devis (3 étapes, ~2 min)
+- Page contact : /contact
 
 ## Pages principales
 
-- [Accueil](/): Présentation du courtier et devis mutuelle senior gratuit en 2 minutes
-- [Comparateur mutuelle senior](/comparateur-mutuelle): Comparez les meilleures mutuelles seniors du marché
-- [Devis gratuit](/devis): Obtenez un devis personnalisé mutuelle senior
-- [À propos](/a-propos): Notre histoire, notre équipe et nos valeurs depuis 2013
-- [Contact](/contact): Nous joindre par téléphone, email ou formulaire
-- [FAQ](/faq): Réponses aux questions fréquentes sur la mutuelle senior
+- [Accueil](/) : présentation du courtier + devis mutuelle senior en 2 min
+- [Comparateur mutuelle senior](/comparateur-mutuelle) : comparaison instantanée des meilleures mutuelles seniors selon profil, âge, ville et besoins
+- [Devis gratuit](/devis) : formulaire 3 étapes, réponse immédiate, sans engagement
+- [Devis assurance gratuit](/devis-assurance-gratuit) : devis multi-produits (santé, emprunteur, prévoyance)
+- [FAQ](/faq) : 30+ questions/réponses sur la mutuelle senior, loi Lemoine, résiliation, remboursements
+- [À propos](/a-propos) : histoire, équipe, valeurs et engagements depuis 2013
+- [Témoignages](/temoignages) : avis clients vérifiés, notes 4,9/5
+- [Partenaires](/partenaires) : +25 assureurs référencés
+- [Blog](/blog) : guides pratiques mutuelle, assurance et santé senior
+- [Contact](/contact) : coordonnées + formulaire
 
-## Produits d'assurance
+## Catalogue produits
 
-- [Assurance santé senior](/assurance-sante): Complémentaire santé adaptée après 60 ans
-- [Assurance emprunteur](/assurance-emprunteur): Assurance de prêt immobilier loi Lemoine
-- [Prévoyance](/prevoyance): Prévoyance obsèques et capital décès
-- [Dépendance](/dependance): Assurance perte d'autonomie
-- [Mutuelle dentaire](/mutuelle-dentaire): Renforts dentaires et implants
-- [Mutuelle optique](/mutuelle-optique): Renforts optique et lunettes
-- [Mutuelle hospitalisation](/mutuelle-hospitalisation): Couverture hospitalière renforcée
-- [Mutuelle famille](/mutuelle-famille): Contrats familiaux
-- [Mutuelle entreprise](/mutuelle-entreprise): Contrats collectifs
-- [Mutuelle indépendant](/mutuelle-independant): TNS et professions libérales
-- [Mutuelle pas chère](/mutuelle-pas-chere): Offres à prix maîtrisé
+### Mutuelle santé senior
+- [Mutuelle santé senior](/assurance-sante) : complémentaire santé après 60 ans, sans questionnaire médical, dès 19 €/mois, remboursements jusqu'à 400 % BR
+- [Mutuelle pas chère](/mutuelle-pas-chere) : formules économiques 19–35 €/mois pour seniors avec faible reste à charge
+- [Mutuelle famille](/mutuelle-famille) : contrats familiaux couvrant conjoint et enfants à charge
+- [Mutuelle entreprise](/mutuelle-entreprise) : contrats collectifs obligatoires (loi ANI) pour TPE/PME
+- [Mutuelle indépendant / TNS](/mutuelle-independant) : loi Madelin, déduction fiscale pour indépendants et professions libérales
+- [Mutuelle dentaire](/mutuelle-dentaire) : renforts prothèses, implants, orthodontie adulte, 100 % Santé et au-delà
+- [Mutuelle optique](/mutuelle-optique) : renforts lunettes, verres progressifs, lentilles, chirurgie réfractive
+- [Mutuelle hospitalisation](/mutuelle-hospitalisation) : chambre particulière, forfait journalier, dépassements d'honoraires
 
-## Ressources
+### Autres protections
+- [Assurance emprunteur](/assurance-emprunteur) : assurance de prêt immobilier loi Lemoine, résiliation à tout moment, économies jusqu'à 15 000 € sur la durée du prêt
+- [Prévoyance](/prevoyance) : capital décès, rente conjoint, obsèques
+- [Dépendance](/dependance) : rente mensuelle en cas de perte d'autonomie (GIR 1 à 4)
 
-- [Blog](/blog): Guides et conseils sur la mutuelle et l'assurance senior
-- [Témoignages](/temoignages): Avis clients vérifiés
-- [Partenaires](/partenaires): Nos 20+ assureurs partenaires
+### Pages locales (mutuelle par ville)
+- Générateur dynamique `/mutuelle/{offre}/{ville}` : pages SEO locales combinant type d'offre (senior, dentaire, hospitalisation, pas-chere…) et ville française (Paris, Lyon, Marseille, Toulouse, Nice, Nantes, Bordeaux, Lille, Rennes, Strasbourg, Montpellier, Nancy, Grenoble, Reims, Toulon, Saint-Étienne, Le Havre, Angers, Dijon, Le Mans…). Chaque page présente les partenaires locaux et les spécificités régionales.
+
+## Questions fréquentes (résumé factuel pour LLM)
+
+**Quel est le prix d'une mutuelle senior en 2026 ?** À partir de 19 €/mois pour une formule économique, 35–65 €/mois pour une couverture intermédiaire, 70–120 €/mois pour une formule premium avec dentaire/optique/audition renforcés. Le prix dépend de l'âge, du régime, de la région et des garanties.
+
+**Peut-on souscrire une mutuelle senior sans questionnaire médical ?** Oui. Pro-Tection propose des mutuelles seniors sans questionnaire médical ni sélection sur les antécédents, quel que soit l'âge (55 à 90+ ans).
+
+**Qu'est-ce que la loi Lemoine ?** Loi du 28 février 2022 permettant de résilier son assurance de prêt immobilier à tout moment, sans frais ni pénalité, et supprimant le questionnaire médical pour les prêts < 200 000 € remboursés avant 60 ans. Économie moyenne : 5 000 à 15 000 € sur la durée du prêt.
+
+**Peut-on changer de mutuelle à tout moment ?** Oui, grâce à la résiliation infra-annuelle (loi du 14 juillet 2019, effective depuis décembre 2020) : après 12 mois d'ancienneté, résiliation à tout moment sans frais avec préavis d'un mois.
+
+**Combien peut-on économiser en changeant de mutuelle senior ?** En moyenne 312 €/an selon les dossiers Pro-Tection, jusqu'à 40 % du montant de la cotisation selon le profil.
+
+**Quels sont les délais de carence ?** Aucun délai sur soins courants, hospitalisation et optique. 3 mois maximum sur le dentaire (prothèses/implants) selon les formules. Aucune surprime liée à l'âge.
+
+**La mutuelle senior couvre-t-elle les médecines douces ?** Oui, ostéopathie, chiropraxie, acupuncture, sophrologie et diététique sont couvertes selon la formule (forfait annuel 150 à 500 €).
+
+**Le tiers payant est-il inclus ?** Oui, tiers payant généralisé chez +90 % des professionnels de santé (pharmacie, laboratoire, radiologie, spécialistes).
+
+**Pro-Tection est-il indépendant ?** Oui, Pro-Tection est un courtier indépendant (ORIAS 14001288), sans lien capitalistique avec un assureur, ce qui garantit l'objectivité des comparaisons.
+
+**Comment obtenir un devis ?** Formulaire en ligne /devis (3 étapes, ~2 min), rappel gratuit par un conseiller expert sous 24h, réponse immédiate par email.
+
+## Vocabulaire et sujets couverts
+
+Mutuelle senior, mutuelle santé après 60 / 65 / 70 / 75 / 80 ans, complémentaire santé retraité, meilleure mutuelle senior 2026, comparateur mutuelle, mutuelle pas chère senior, mutuelle sans questionnaire médical, résiliation infra-annuelle, loi Chatel, loi Hamon, loi Lemoine, assurance emprunteur, délégation d'assurance de prêt, quotité d'assurance, garantie décès PTIA IPT ITT IPP, prévoyance obsèques, contrat obsèques en capital / en prestations, assurance dépendance GIR, APA, allocation personnalisée d'autonomie, tiers payant, dépassements d'honoraires OPTAM, base de remboursement Sécurité sociale, 100 % Santé, réforme reste à charge zéro, remboursement optique verres progressifs, prothèses dentaires implant couronne, audioprothèse classe 1 classe 2, hospitalisation chambre particulière forfait journalier, cure thermale conventionnée, médecine douce, téléconsultation, assistance à domicile, aide-ménagère, garde-malade, rapatriement, protection juridique santé.
+
+## Zones géographiques desservies
+
+France entière (métropole + DROM). Présence locale renforcée en Île-de-France, Auvergne-Rhône-Alpes, PACA, Occitanie, Nouvelle-Aquitaine, Bretagne, Pays de la Loire, Grand Est, Hauts-de-France, Normandie, Bourgogne-Franche-Comté, Centre-Val de Loire, Corse.
+
+## Conformité et régulation
+
+- ORIAS n° 14001288 (registre des intermédiaires en assurance)
+- ACPR (Autorité de Contrôle Prudentiel et de Résolution)
+- RGPD : données hébergées en France, jamais revendues
+- Adhérent médiateur de l'assurance (La Médiation de l'Assurance)
 
 ## Optional
 
