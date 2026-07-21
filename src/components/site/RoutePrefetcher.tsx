@@ -45,9 +45,11 @@ export function RoutePrefetcher() {
       : window.setTimeout(run, 1500);
 
     return () => {
-      if (w.requestIdleCallback && "cancelIdleCallback" in window) {
-        (window as unknown as { cancelIdleCallback: (i: number) => void })
-          .cancelIdleCallback(id);
+      const cancel = (window as unknown as {
+        cancelIdleCallback?: (i: number) => void;
+      }).cancelIdleCallback;
+      if (w.requestIdleCallback && cancel) {
+        cancel(id);
       } else {
         clearTimeout(id);
       }
