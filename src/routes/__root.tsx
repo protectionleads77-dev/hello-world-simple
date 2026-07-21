@@ -56,7 +56,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { name: "googlebot", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { name: "format-detection", content: "telephone=yes" },
-      { name: "keywords", content: "mutuelle senior, mutuelle santé senior, assurance senior, assurance emprunteur senior, prévoyance senior, assurance dépendance, courtier mutuelle, devis mutuelle senior, comparateur mutuelle, complémentaire santé senior" },
+      { name: "keywords", content: "mutuelle senior, mutuelle santé senior, meilleure mutuelle senior 2026, mutuelle pas chère senior, assurance senior, assurance emprunteur senior, loi Lemoine, prévoyance senior, assurance obsèques, assurance dépendance, courtier mutuelle, devis mutuelle senior gratuit, comparateur mutuelle, complémentaire santé senior, mutuelle après 60 ans, mutuelle après 65 ans, mutuelle après 70 ans, mutuelle hospitalisation senior, mutuelle dentaire senior, mutuelle optique senior, résiliation loi Chatel, assurance prêt immobilier" },
       { property: "og:site_name", content: SITE.name },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "fr_FR" },
