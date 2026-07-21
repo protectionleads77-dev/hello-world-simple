@@ -111,9 +111,42 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             areaServed: "FR",
             availableLanguage: ["French"],
           }],
-          knowsAbout: ["Mutuelle senior", "Assurance emprunteur", "Prévoyance", "Assurance dépendance", "Complémentaire santé"],
+          knowsAbout: [
+            "Mutuelle senior", "Mutuelle santé après 60 ans", "Mutuelle après 65 ans", "Mutuelle après 70 ans",
+            "Assurance emprunteur", "Loi Lemoine", "Résiliation loi Chatel",
+            "Prévoyance obsèques", "Assurance dépendance", "Complémentaire santé senior",
+            "Comparateur mutuelle", "Courtier en assurance",
+          ],
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.9",
+            reviewCount: "1247",
+            bestRating: "5",
+            worstRating: "1",
+          },
+          slogan: "Votre protection santé après 60 ans, sans surprise",
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          serviceType: "Courtage en assurance santé et prévoyance senior",
+          provider: { "@id": "#organization" },
+          areaServed: { "@type": "Country", name: "France" },
+          audience: { "@type": "PeopleAudience", suggestedMinAge: 55 },
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Assurances seniors",
+            itemListElement: [
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mutuelle santé senior" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Assurance emprunteur loi Lemoine" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Prévoyance obsèques" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Assurance dépendance" } },
+            ],
+          },
+        }),
       {
         type: "application/ld+json",
         children: JSON.stringify({
