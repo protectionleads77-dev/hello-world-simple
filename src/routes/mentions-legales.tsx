@@ -6,8 +6,11 @@ export const Route = createFileRoute("/mentions-legales")({
   head: () => ({
     meta: [
       { title: `Mentions légales — ${SITE.name}` },
-      { name: "description", content: `Mentions légales du site ${SITE.name}, courtier en assurance.` },
+      { name: "description", content: `Mentions légales du site ${SITE.name}, courtier en assurance santé senior, assurance emprunteur et prévoyance immatriculé ORIAS.` },
       { name: "robots", content: "noindex, follow" },
+      { property: "og:title", content: `Mentions légales — ${SITE.name}` },
+      { property: "og:description", content: `Informations légales et réglementaires de ${SITE.name}.` },
+      { property: "og:type", content: "website" },
       { property: "og:url", content: "/mentions-legales" },
     ],
     links: [{ rel: "canonical", href: "/mentions-legales" }],
