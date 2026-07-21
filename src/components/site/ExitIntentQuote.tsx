@@ -33,13 +33,13 @@ export function ExitIntentQuote() {
     const isDesktop = window.matchMedia("(min-width: 1024px)").matches;
 
     const onMouseOut = (e: MouseEvent) => {
-      if (e.clientY <= 0 && !e.relatedTarget) trigger("mouse");
+      if (e.clientY <= 0 && !e.relatedTarget) trigger();
     };
     const onScroll = () => {
       const p = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
-      if (p > 0.7) trigger("scroll");
+      if (p > 0.7) trigger();
     };
-    const timeout = window.setTimeout(() => trigger("idle"), isDesktop ? 60000 : 45000);
+    const timeout = window.setTimeout(() => trigger(), isDesktop ? 60000 : 45000);
 
     if (isDesktop) document.addEventListener("mouseout", onMouseOut);
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -49,7 +49,7 @@ export function ExitIntentQuote() {
       document.removeEventListener("mouseout", onMouseOut);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [pathname, open, isOpen]);
+  }, [pathname, open]);
 
   return null;
 }
