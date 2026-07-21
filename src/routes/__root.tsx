@@ -162,6 +162,7 @@ function SiteShell() {
       <Outlet />
       <Footer />
       <FloatingCTAs />
+      <ExitIntentQuote />
       <VisitorTracker />
       <Toaster position="top-center" richColors />
     </>
