@@ -23,11 +23,11 @@ export function ExitIntentQuote() {
     } catch {}
 
     let fired = false;
-    const trigger = (source: string) => {
-      if (fired || isOpen) return;
+    const trigger = () => {
+      if (fired) return;
       fired = true;
       try { sessionStorage.setItem(KEY, "1"); } catch {}
-      open({ trigger: `exit_intent_${source}` } as never);
+      open();
     };
 
     const isDesktop = window.matchMedia("(min-width: 1024px)").matches;
