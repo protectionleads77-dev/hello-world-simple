@@ -971,6 +971,131 @@ tpl.push(
   )
 );
 
+// ---------------- Block AD — Pillar rich content (2026, unique local images) ----------------
+tpl.push(
+  T(
+    "Mutuelle senior couple : garanties et tarifs 2026",
+    "Mutuelle senior en couple 2026 : garanties à mutualiser, tarifs réels, remise couple et astuces pour économiser jusqu'à 480 €/an à deux.",
+    "mutuelle-senior",
+    ["mutuelle senior couple", "mutuelle couple retraité", "tarif couple 2026", "économies"],
+    [
+      { h2: "Souscrire en couple : un vrai levier d'économies", body: "En 2026, la plupart des mutuelles seniors accordent une remise couple de 5 à 12 % sur le second adhérent. Sur un contrat de 95 €/mois par personne, l'économie annuelle atteint 220 à 480 € — sans compter le partage des franchises annuelles et de certains forfaits (optique, médecines douces) qui font baisser le reste à charge global du foyer." },
+      { h2: "Les garanties à mutualiser intelligemment", body: "Chaque conjoint n'a pas les mêmes besoins : privilégiez un socle commun solide (hospitalisation 300 % BR, dentaire 300 %, panier 100 % Santé) puis renforcez individuellement là où c'est utile — audition pour Monsieur, ostéopathie et kiné pour Madame, par exemple. Certains contrats couples autorisent un renfort optionnel par personne sans dupliquer les frais fixes." },
+      { h2: "Les tarifs réels 2026 pour un couple senior", body: "Couple 62-64 ans : 130-190 €/mois pour une couverture confortable. Couple 68-72 ans : 180-260 €/mois. Couple 75-80 ans : 240-340 €/mois. En province, comptez 10 à 25 % de moins qu'en Île-de-France. Un audit tous les 24 mois permet de récupérer 15 à 30 % après une hausse tarifaire excessive." },
+      { h2: "5 astuces pour payer moins cher à deux", body: "1) Négocier la remise couple avant signature (rarement affichée en ligne). 2) Choisir la même mutuelle pour simplifier les remboursements croisés. 3) Aligner les échéances annuelles pour renégocier ensemble. 4) Souscrire une franchise annuelle partagée de 100 € (économie de 12-18 %). 5) Passer par un courtier senior indépendant qui met en concurrence 25+ assureurs sur votre profil couple." },
+    ],
+    [
+      { q: "La remise couple est-elle systématique ?", a: "Non, elle dépend de l'assureur. Environ 7 mutuelles seniors sur 10 la proposent, mais rarement en évidence — demandez-la explicitement." },
+      { q: "Peut-on avoir des niveaux de garanties différents dans un contrat couple ?", a: "Oui chez la majorité des assureurs modernes. Chaque conjoint peut choisir sa formule (essentielle / confort / premium) tout en profitant de la remise couple." },
+      { q: "Le décès d'un conjoint modifie-t-il le contrat ?", a: "Le survivant conserve automatiquement le contrat en formule individuelle, sans nouveau questionnaire, avec un ajustement tarifaire (perte de la remise couple)." },
+      ...faqMutuelle,
+    ]
+  )
+);
+
+tpl.push(
+  T(
+    "Téléconsultation senior : remboursement 2026",
+    "Téléconsultation senior en 2026 : remboursement Sécu 70 %, prise en charge mutuelle, plateformes gratuites et bonnes pratiques pour bien l'utiliser.",
+    "sante-senior",
+    ["téléconsultation senior", "remboursement téléconsultation", "médecin en ligne", "e-santé 2026"],
+    [
+      { h2: "Téléconsultation : ce qui a changé en 2026", body: "Depuis la généralisation post-COVID, la téléconsultation est devenue un droit courant pour tous les assurés, y compris les seniors. En 2026, 42 % des consultations de médecine générale en zone rurale se font désormais à distance. Pour les 65 ans et plus, c'est un accès simplifié aux généralistes, aux psychiatres, et à certains spécialistes (dermatologie, endocrinologie) — sans déplacement ni salle d'attente." },
+      { h2: "Comment fonctionne le remboursement", body: "La téléconsultation est remboursée exactement comme une consultation en cabinet : 70 % par l'Assurance Maladie sur la base de 26,50 € (généraliste secteur 1). Votre mutuelle senior complète le ticket modérateur (30 %) et prend en charge les éventuels dépassements. Aucune avance de frais si vous utilisez une plateforme partenaire de votre mutuelle en tiers payant intégral." },
+      { h2: "Les plateformes utilisables (et gratuites)", body: "Doctolib, Qare, Livi, Maiia et Hellocare dominent le marché. La plupart des mutuelles seniors incluent désormais un accès gratuit et illimité à l'une d'entre elles — parfois avec un service dédié 24/7. Vérifiez sur votre tableau de garanties la mention 'téléconsultation illimitée incluse' : elle vaut 12 à 25 €/mois." },
+      { h2: "Bien préparer sa téléconsultation quand on est senior", body: "Notez vos symptômes, la date d'apparition et vos traitements en cours. Ayez à portée de main votre carte Vitale, votre ordonnance récente et un tensiomètre si vous en avez. Choisissez un endroit calme, bien éclairé, et testez le son 5 minutes avant. Pour les seniors moins à l'aise avec l'informatique, un proche peut assister — la CNIL l'autorise avec accord verbal." },
+    ],
+    [
+      { q: "La téléconsultation compte-t-elle dans le parcours de soins ?", a: "Oui, à condition qu'elle soit réalisée avec votre médecin traitant ou sur son orientation. Sinon, le remboursement chute à 30 %." },
+      { q: "Peut-on obtenir une ordonnance en téléconsultation ?", a: "Oui, y compris pour un renouvellement de traitement chronique. L'ordonnance est envoyée par mail ou déposée directement à la pharmacie de votre choix." },
+      { q: "Ma mutuelle prend-elle en charge la téléconsultation privée non conventionnée ?", a: "Certaines formules premium le font (30 à 50 €/consultation), utile pour des seconds avis ou des spécialistes difficiles d'accès." },
+    ]
+  )
+);
+
+tpl.push(
+  T(
+    "Mutuelle senior fonctionnaire retraité 2026",
+    "Mutuelle senior fonctionnaire retraité en 2026 : référencement, participation employeur, MFP, MGEN, comparatif avec les contrats individuels.",
+    "mutuelle-senior",
+    ["mutuelle fonctionnaire retraité", "MFP", "MGEN", "référencement ministériel", "senior 2026"],
+    [
+      { h2: "Le régime de mutuelle pour fonctionnaire retraité en 2026", body: "Depuis la réforme de la protection sociale complémentaire (PSC) engagée en 2024-2026, les fonctionnaires retraités conservent un accès privilégié aux contrats référencés par leur ministère d'origine (Éducation nationale, Intérieur, Défense, Finances…). La participation employeur, bien que réduite après la retraite (15 € à 45 €/mois selon le ministère), reste un avantage réel par rapport aux contrats individuels du marché privé." },
+      { h2: "MFP, MGEN, Intériale : quel opérateur choisir ?", body: "MGEN reste dominante chez les enseignants et le personnel hospitalier (5,5 millions d'adhérents). MFP Services fédère plusieurs mutuelles ministérielles. Intériale couvre principalement la Police et la Sécurité. Chaque opérateur propose plusieurs niveaux de garanties, du 'socle référencé' (obligatoire pour bénéficier de la participation) au 'renfort premium' facultatif — l'écart de prix va de 45 à 140 €/mois." },
+      { h2: "Comparatif avec un contrat senior privé", body: "À garanties équivalentes, un contrat référencé fonctionnaire est 10 à 20 % moins cher qu'un contrat privé grâce à la participation employeur. En revanche, les mutuelles privées senior sont souvent plus souples sur les médecines douces, l'audition haut de gamme et les délais de carence. Un audit s'impose tous les 3 ans : dans 4 cas sur 10, un fonctionnaire retraité gagne à passer sur un contrat privé après 75 ans." },
+      { h2: "Comment optimiser sa couverture", body: "1) Vérifier chaque année que vous êtes toujours 'ayant droit référencé' (attestation ministérielle). 2) Additionner participation employeur + cotisation nette pour comparer avec les offres privées. 3) Souscrire un renfort optique/dentaire séparé si votre socle référencé plafonne à 100 % BR. 4) En cas de couple mixte (fonctionnaire + secteur privé), comparer chaque conjoint séparément — la meilleure solution est rarement le contrat commun." },
+    ],
+    [
+      { q: "Puis-je garder ma mutuelle MGEN à la retraite ?", a: "Oui, la MGEN continue de vous couvrir sans interruption. La cotisation évolue selon un barème dédié aux retraités, généralement moins avantageux que pour les actifs." },
+      { q: "La participation employeur continue-t-elle après la retraite ?", a: "Oui, dans les ministères ayant signé un accord PSC, à hauteur de 15 à 45 €/mois selon les corps et les grades." },
+      { q: "Un fonctionnaire retraité peut-il souscrire une mutuelle senior privée ?", a: "Oui, aucune obligation de rester dans le contrat référencé. La sortie est possible chaque année, ou à tout moment après un an (résiliation infra-annuelle)." },
+    ]
+  )
+);
+
+tpl.push(
+  T(
+    "Médecines douces et mutuelle senior 2026",
+    "Médecines douces (ostéopathie, sophrologie, acupuncture) : remboursement mutuelle senior 2026, forfaits moyens, plafonds et bonnes pratiques.",
+    "sante-senior",
+    ["médecines douces", "ostéopathie mutuelle", "sophrologie", "acupuncture", "senior 2026"],
+    [
+      { h2: "Pourquoi les seniors utilisent de plus en plus les médecines douces", body: "En 2026, 58 % des Français de plus de 60 ans déclarent recourir au moins une fois par an aux médecines douces : ostéopathie contre l'arthrose, sophrologie pour le sommeil et l'anxiété, acupuncture contre les douleurs chroniques, naturopathie pour la ménopause et la digestion. Ces disciplines ne sont pas remboursées par la Sécurité sociale — d'où l'importance d'une mutuelle senior qui les couvre correctement." },
+      { h2: "Ce que remboursent les mutuelles seniors en 2026", body: "Les formules d'entrée de gamme ignorent souvent les médecines douces. Les formules confort proposent un forfait annuel de 150 à 250 €, généralement plafonné à 25-40 € par séance et 4-8 séances/an. Les formules premium montent à 400-600 €/an, avec parfois un forfait dédié 'kinésithérapie non conventionnée' très utile après une chirurgie ou pour la rééducation post-AVC." },
+      { h2: "Les disciplines les mieux couvertes", body: "Top 5 : ostéopathie (couverte par 92 % des contrats seniors), acupuncture (74 %), sophrologie (61 %), chiropraxie (48 %), étiopathie (35 %). Attention, l'homéopathie n'est presque plus remboursée depuis son déremboursement Sécu de 2021 : quelques rares contrats incluent un forfait 'phyto-homéo' de 100-150 €/an." },
+      { h2: "3 pièges à éviter", body: "1) Le plafond par séance : un forfait de 200 €/an à 25 €/séance ne couvre que 8 séances — vérifiez les deux chiffres. 2) Le praticien doit être diplômé et enregistré au RPPS ou ADELI (sinon aucun remboursement). 3) Certains contrats exigent la facture originale et un formulaire spécifique — privilégiez les mutuelles avec app mobile permettant le télé-envoi." },
+    ],
+    [
+      { q: "L'ostéopathie est-elle prise en charge par la Sécurité sociale ?", a: "Non, aucune prise en charge Sécu sauf si elle est pratiquée par un kinésithérapeute avec prescription médicale. Seule la mutuelle rembourse l'ostéopathe pur." },
+      { q: "Combien coûte une séance d'ostéopathie en 2026 ?", a: "En moyenne 55 à 75 € en cabinet, jusqu'à 90 € à Paris. Un forfait mutuelle de 4 x 40 € couvre donc partiellement l'essentiel des besoins d'un senior." },
+      { q: "Quelle est la meilleure formule pour un senior actif ?", a: "Une formule confort à forfait 300-400 €/an avec plafond de 40 €/séance minimum, orientée médecines douces + kiné non conventionnée." },
+    ]
+  )
+);
+
+tpl.push(
+  T(
+    "Cure thermale senior : remboursement 2026",
+    "Cure thermale senior en 2026 : indications remboursées Sécu, prise en charge mutuelle, coût réel, ALD et démarches administratives.",
+    "sante-senior",
+    ["cure thermale senior", "remboursement cure thermale", "thermalisme 2026", "ALD"],
+    [
+      { h2: "Les cures thermales remboursées par la Sécurité sociale", body: "En 2026, l'Assurance Maladie rembourse 12 orientations thérapeutiques : rhumatologie (n°1 chez les seniors — arthrose, lombalgies), phlébologie, voies respiratoires, dermatologie, neurologie, maladies cardio-artérielles, affections urinaires, affections digestives, gynécologie, troubles du développement de l'enfant, affections psychosomatiques, et affections des muqueuses bucco-linguales. La prescription doit émaner de votre médecin traitant." },
+      { h2: "Ce que rembourse la Sécu et ce qui reste à charge", body: "La Sécurité sociale prend en charge 65 % du forfait thermal (environ 400 €) et 70 % des honoraires médicaux, dans la limite des tarifs conventionnés. Restent à votre charge : le transport (remboursé partiellement sous conditions de ressources), l'hébergement (750 à 2 200 € pour 18 jours), les repas, les frais de station et les soins hors prescription. Total non remboursé moyen en 2026 : 1 100 à 2 800 € par cure." },
+      { h2: "Le rôle de la mutuelle senior", body: "Une bonne mutuelle senior verse un forfait 'cure thermale' de 150 à 500 €/an, couvrant tout ou partie du reste à charge sur l'hébergement, le transport et les honoraires. Les formules premium montent à 700-900 €/an. Attention : ce forfait est souvent limité à une cure/an et soumis à un délai de carence de 6 à 10 mois — anticipez la souscription 12 mois avant la cure." },
+      { h2: "ALD, invalidité et prise en charge à 100 %", body: "Si vous êtes en Affection Longue Durée (ALD) pour une pathologie en rapport avec la cure (arthrose sévère, insuffisance cardiaque…), la Sécurité sociale rembourse 100 % du forfait thermal et des honoraires — mais l'hébergement reste à charge sauf mutuelle. Pour les bénéficiaires de la CSS, une aide complémentaire peut couvrir hébergement et transport." },
+    ],
+    [
+      { q: "Combien de cures peut-on faire par an ?", a: "Une seule cure conventionnée par an est remboursée par la Sécurité sociale. Une seconde reste possible mais 100 % à votre charge." },
+      { q: "La cure thermale nécessite-t-elle un accord préalable ?", a: "Oui, votre médecin remplit le formulaire S3110, adressé à la CPAM. La réponse arrive sous 2 à 3 semaines. Sans accord, aucun remboursement." },
+      { q: "Peut-on choisir librement sa station thermale ?", a: "Oui parmi les 90+ stations agréées en France, à condition qu'elle traite l'orientation thérapeutique prescrite (une station rhumatologie ne peut pas soigner une pathologie ORL, par exemple)." },
+    ]
+  )
+);
+
+tpl.push(
+  T(
+    "Mutuelle senior retour en France : mode d'emploi",
+    "Retour en France après expatriation : comment souscrire une mutuelle senior sans carence, réintégrer la Sécurité sociale et éviter les mauvaises surprises en 2026.",
+    "mutuelle-senior",
+    ["mutuelle senior expatrié", "retour en France", "réintégration Sécurité sociale", "senior 2026"],
+    [
+      { h2: "Étape 1 — Réintégrer la Sécurité sociale française", body: "Dès votre retour, prenez rendez-vous à la CPAM de votre nouveau domicile avec justificatif de résidence, passeport, pièce d'identité et attestation de départ de votre régime étranger. La réaffiliation à l'Assurance Maladie est automatique pour les Français retraités du régime général. Pour les anciens affiliés CFE (Caisse des Français de l'Étranger), la bascule vers la Sécu est effective sous 4 à 8 semaines. Sans réaffiliation, aucune mutuelle senior ne peut vous couvrir." },
+      { h2: "Étape 2 — Choisir une mutuelle senior adaptée aux 'retours'", body: "Les seniors de retour d'expatriation sont un profil courant : plusieurs mutualistes (dont les grands mutualistes historiques) proposent une souscription immédiate sans questionnaire médical et sans délai de carence, à condition de justifier d'une couverture continue à l'étranger sur les 12 derniers mois (attestation CFE, contrat international ou attestation locale). C'est le levier n°1 pour éviter les 3-6 mois d'attente sur le dentaire et l'optique." },
+      { h2: "Étape 3 — Négocier l'ancienneté et les délais de carence", body: "Présentez votre attestation d'ancienneté à votre courtier : la majorité des mutuelles seniors reprennent partiellement ou totalement l'ancienneté acquise à l'étranger, ce qui supprime les carences. Cette pratique n'est presque jamais mise en avant sur les sites en ligne : elle se négocie en signant via un courtier partenaire de l'assureur." },
+      { h2: "Étape 4 — Les pièges spécifiques aux retours d'expatriation", body: "1) Le trou de couverture : ne résiliez jamais votre assurance internationale avant d'avoir la carte Vitale + la nouvelle mutuelle active. 2) Les soins débutés à l'étranger : demandez à l'assureur français s'ils sont pris en charge en France (implants, prothèses en cours). 3) La fiscalité : la CSG/CRDS s'applique à nouveau sur vos pensions dès la réinstallation. 4) Les enfants majeurs restés à l'étranger : ils peuvent rester rattachés à votre mutuelle jusqu'à 28 ans sous conditions." },
+    ],
+    [
+      { q: "Combien de temps pour être couvert par une mutuelle après un retour d'expatriation ?", a: "Entre 4 et 8 semaines pour la Sécurité sociale, puis prise d'effet immédiate au 1er du mois suivant la signature de la mutuelle — soit environ 8 à 10 semaines au total." },
+      { q: "Faut-il un questionnaire médical au retour ?", a: "Non pour la mutuelle santé (interdit par la loi). Oui pour l'assurance emprunteur ou la prévoyance décès si vous en souscrivez une à cette occasion." },
+      { q: "Puis-je garder mon contrat CFE en complément ?", a: "Non, la CFE cesse d'être active dès que vous redevenez résident fiscal français. Un rachat de garanties spécifiques (voyages, ex-expat) reste possible chez certains assureurs internationaux." },
+    ]
+  )
+);
+
+
+
+
 
 // ---------------- Generate full Article objects ----------------
 const slugify = (s: string) =>
