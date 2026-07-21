@@ -40,19 +40,15 @@ export function RoutePrefetcher() {
     };
 
     const w = window as IdleWindow;
-    const id = w.requestIdleCallback
-      ? w.requestIdleCallback(run, { timeout: 3000 })
-      : window.setTimeout(run, 1500);
+    const idle = w.requestIdleCallback;
+    const id = idle ? idle(run, { timeout: 3000 }) : window.setTimeout(run, 1500);
 
     return () => {
       const cancel = (window as unknown as {
         cancelIdleCallback?: (i: number) => void;
       }).cancelIdleCallback;
-      if (w.requestIdleCallback && cancel) {
-        cancel(id);
-      } else {
-        clearTimeout(id);
-      }
+      if (idle && cancel) cancel(id);
+      else clearTimeout(id);
     };
   }, [router]);
 
