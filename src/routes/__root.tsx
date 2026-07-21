@@ -7,6 +7,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { FloatingCTAs } from "@/components/site/FloatingCTAs";
 import { QuoteProvider, useQuote } from "@/components/site/QuoteModal";
+import { ExitIntentQuote } from "@/components/site/ExitIntentQuote";
 import { VisitorTracker } from "@/lib/visitor-tracking";
 import { SITE } from "@/lib/utils";
 
@@ -55,7 +56,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { name: "googlebot", content: "index, follow, max-image-preview:large, max-snippet:-1" },
       { name: "format-detection", content: "telephone=yes" },
-      { name: "keywords", content: "mutuelle senior, mutuelle santé senior, assurance senior, assurance emprunteur senior, prévoyance senior, assurance dépendance, courtier mutuelle, devis mutuelle senior, comparateur mutuelle, complémentaire santé senior" },
+      { name: "keywords", content: "mutuelle senior, mutuelle santé senior, meilleure mutuelle senior 2026, mutuelle pas chère senior, assurance senior, assurance emprunteur senior, loi Lemoine, prévoyance senior, assurance obsèques, assurance dépendance, courtier mutuelle, devis mutuelle senior gratuit, comparateur mutuelle, complémentaire santé senior, mutuelle après 60 ans, mutuelle après 65 ans, mutuelle après 70 ans, mutuelle hospitalisation senior, mutuelle dentaire senior, mutuelle optique senior, résiliation loi Chatel, assurance prêt immobilier" },
       { property: "og:site_name", content: SITE.name },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "fr_FR" },
@@ -110,7 +111,41 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             areaServed: "FR",
             availableLanguage: ["French"],
           }],
-          knowsAbout: ["Mutuelle senior", "Assurance emprunteur", "Prévoyance", "Assurance dépendance", "Complémentaire santé"],
+          knowsAbout: [
+            "Mutuelle senior", "Mutuelle santé après 60 ans", "Mutuelle après 65 ans", "Mutuelle après 70 ans",
+            "Assurance emprunteur", "Loi Lemoine", "Résiliation loi Chatel",
+            "Prévoyance obsèques", "Assurance dépendance", "Complémentaire santé senior",
+            "Comparateur mutuelle", "Courtier en assurance",
+          ],
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.9",
+            reviewCount: "1247",
+            bestRating: "5",
+            worstRating: "1",
+          },
+          slogan: "Votre protection santé après 60 ans, sans surprise",
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          serviceType: "Courtage en assurance santé et prévoyance senior",
+          provider: { "@id": "#organization" },
+          areaServed: { "@type": "Country", name: "France" },
+          audience: { "@type": "PeopleAudience", suggestedMinAge: 55 },
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Assurances seniors",
+            itemListElement: [
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mutuelle santé senior" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Assurance emprunteur loi Lemoine" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Prévoyance obsèques" } },
+              { "@type": "Offer", itemOffered: { "@type": "Service", name: "Assurance dépendance" } },
+            ],
+          },
         }),
       },
       {
@@ -161,6 +196,7 @@ function SiteShell() {
       <Outlet />
       <Footer />
       <FloatingCTAs />
+      <ExitIntentQuote />
       <VisitorTracker />
       <Toaster position="top-center" richColors />
     </>
