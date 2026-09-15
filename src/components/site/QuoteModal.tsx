@@ -235,7 +235,7 @@ export function QuoteModal({
         utm_campaign: params?.get("utm_campaign") || undefined,
       });
       if (res?.ok && phpResult.success) {
-        toast.success("Demande envoyée ! Un conseiller vous rappelle sous 24h.");
+        toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         onOpenChange(false);
         reset();
       } else if (res?.ok) {

@@ -63,7 +63,7 @@ export function InlineQuoteForm({
         referrer,
       });
       if (res?.ok && phpResult.success) {
-        toast.success("Demande envoyée ! Un conseiller vous rappelle sous 24h.");
+        toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         reset();
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
