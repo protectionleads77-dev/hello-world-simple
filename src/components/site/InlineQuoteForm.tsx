@@ -3,10 +3,12 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { toast } from "sonner";
+import { useNavigate } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { submitQuoteRequest } from "@/lib/leads.functions";
+import { useNavigate } from "@tanstack/react-router";
 import { sendLeadToPhp } from "@/lib/php-api";
 
 const schema = z.object({
@@ -37,6 +39,7 @@ export function InlineQuoteForm({
   cta?: string;
 }) {
   const submit = useServerFn(submitQuoteRequest);
+  const navigate = useNavigate();
   const { register, handleSubmit, reset, formState: { errors, isSubmitting } } = useForm<Vals>({
     resolver: zodResolver(schema),
     defaultValues: { gdpr_consent: false as unknown as true },
@@ -65,6 +68,7 @@ export function InlineQuoteForm({
       if (res?.ok && phpResult.success) {
         toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         reset();
+        if (typeof window !== "undefined") navigate('/thankyou');
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
       } else {

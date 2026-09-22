@@ -8,6 +8,7 @@ import {
   ArrowLeft, ArrowRight, Check, Phone, Mail, MessageSquare, Clock,
 } from "lucide-react";
 import { toast } from "sonner";
+import { useNavigate } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { Button } from "@/components/ui/button";
 import { Input, Textarea } from "@/components/ui/input";
@@ -83,6 +84,7 @@ export function QuoteModal({
   defaultType?: string;
 }) {
   const submit = useServerFn(submitQuoteRequest);
+  const navigate = useNavigate();
   const [step, setStep] = React.useState(0);
   const [communes, setCommunes] = React.useState<Array<{ code: string; nom: string; codesPostaux: string[] }>>([]);
   const recoveredRef = React.useRef(false);
@@ -238,6 +240,7 @@ export function QuoteModal({
         toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         onOpenChange(false);
         reset();
+        if (typeof window !== "undefined") navigate('/thankyou');
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
       } else {

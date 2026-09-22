@@ -5,6 +5,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Mail, MapPin, Phone, Clock } from "lucide-react";
 import { toast } from "sonner";
+import { useNavigate } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { PageHero } from "@/components/site/PageHero";
 import { Button } from "@/components/ui/button";
@@ -39,6 +40,7 @@ type Vals = z.infer<typeof schema>;
 
 function ContactPage() {
   const submit = useServerFn(submitCallbackRequest);
+  const navigate = useNavigate();
   const { register, handleSubmit, reset, formState: { errors, isSubmitting } } = useForm<Vals>({
     resolver: zodResolver(schema),
   });
@@ -71,6 +73,9 @@ function ContactPage() {
       if (res?.ok && phpResult.success) {
         toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         reset();
+        if (typeof window !== "undefined") {
+          navigate('/thankyou');
+        }
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
       } else {
