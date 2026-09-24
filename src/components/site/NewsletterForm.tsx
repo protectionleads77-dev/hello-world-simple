@@ -3,6 +3,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { toast } from "sonner";
 import { useServerFn } from "@tanstack/react-start";
+import { useNavigate } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { subscribeNewsletter } from "@/lib/leads.functions";
@@ -15,6 +16,7 @@ type Vals = z.infer<typeof schema>;
 
 export function NewsletterForm() {
   const submit = useServerFn(subscribeNewsletter);
+  const navigate = useNavigate();
   const { register, handleSubmit, reset, formState: { isSubmitting, errors } } = useForm<Vals>({
     resolver: zodResolver(schema),
   });
@@ -28,6 +30,7 @@ export function NewsletterForm() {
       if (res?.ok) {
         toast.success("Merci ! Vous êtes inscrit·e à notre newsletter.");
         reset();
+        if (typeof window !== "undefined") navigate('/thankyou');
       } else toast.error(res?.error ?? "Une erreur est survenue.");
     } catch {
       toast.error("Erreur réseau. Merci de réessayer.");
