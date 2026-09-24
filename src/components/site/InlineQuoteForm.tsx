@@ -68,8 +68,12 @@ export function InlineQuoteForm({
         toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         reset();
         if (typeof window !== "undefined") {
-          if (typeof navigate === 'function') navigate('/thankyou');
-          else window.location.href = '/thankyou';
+          if (typeof navigate === 'function') {
+            navigate('/thankyou');
+            setTimeout(() => { if (window.location.pathname !== '/thankyou') window.location.assign('/thankyou'); }, 250);
+          } else {
+            window.location.assign('/thankyou');
+          }
         }
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");

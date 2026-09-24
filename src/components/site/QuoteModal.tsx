@@ -241,8 +241,14 @@ export function QuoteModal({
         onOpenChange(false);
         reset();
         if (typeof window !== "undefined") {
-          if (typeof navigate === 'function') navigate('/thankyou');
-          else window.location.href = '/thankyou';
+          if (typeof navigate === 'function') {
+            // attempt SPA navigation first
+            navigate('/thankyou');
+            // ensure navigation happens in cases where router prevents it
+            setTimeout(() => { if (window.location.pathname !== '/thankyou') window.location.assign('/thankyou'); }, 250);
+          } else {
+            window.location.assign('/thankyou');
+          }
         }
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
