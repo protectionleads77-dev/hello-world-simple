@@ -30,7 +30,10 @@ export function NewsletterForm() {
       if (res?.ok) {
         toast.success("Merci ! Vous êtes inscrit·e à notre newsletter.");
         reset();
-        if (typeof window !== "undefined") navigate('/thankyou');
+        if (typeof window !== "undefined") {
+          if (typeof navigate === 'function') navigate('/thankyou');
+          else window.location.href = '/thankyou';
+        }
       } else toast.error(res?.error ?? "Une erreur est survenue.");
     } catch {
       toast.error("Erreur réseau. Merci de réessayer.");

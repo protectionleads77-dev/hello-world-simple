@@ -240,7 +240,10 @@ export function QuoteModal({
         toast.success("Merci pour votre soumission. Votre demande a bien été reçue.");
         onOpenChange(false);
         reset();
-        if (typeof window !== "undefined") navigate('/thankyou');
+        if (typeof window !== "undefined") {
+          if (typeof navigate === 'function') navigate('/thankyou');
+          else window.location.href = '/thankyou';
+        }
       } else if (res?.ok) {
         toast.error(phpResult.error ?? "Le lead a été enregistré localement, mais l'envoi vers l'admin a échoué.");
       } else {

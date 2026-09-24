@@ -89,7 +89,10 @@ export function NewsletterPopup() {
         } catch {}
         reset();
         setOpen(false);
-        if (typeof window !== "undefined") navigate('/thankyou');
+        if (typeof window !== "undefined") {
+          if (typeof navigate === 'function') navigate('/thankyou');
+          else window.location.href = '/thankyou';
+        }
       } else {
         toast.error(res?.error ?? "Une erreur est survenue.");
       }
