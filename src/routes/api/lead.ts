@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-const PHP_API_BASE = "https://draminesaid.com/directadmin/protectlanding";
+const PHP_API_BASE = "https://luccibyey.com.tn/protectlanding";
 
 function toUrlSearchParams(payload: Record<string, unknown>) {
   const params = new URLSearchParams();
