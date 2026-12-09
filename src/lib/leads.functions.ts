@@ -34,7 +34,7 @@ const QuoteSchema = z.object({
 });
 
 export const submitQuoteRequest = createServerFn({ method: "POST" })
-  .inputValidator((input) => QuoteSchema.parse(input))
+  .validator((input) => QuoteSchema.parse(input))
   .handler(async (): Promise<{ ok: boolean; error?: string }> => ({ ok: true }));
 
 const CallbackSchema = z.object({
@@ -49,7 +49,7 @@ const CallbackSchema = z.object({
 });
 
 export const submitCallbackRequest = createServerFn({ method: "POST" })
-  .inputValidator((input) => CallbackSchema.parse(input))
+  .validator((input) => CallbackSchema.parse(input))
   .handler(async (): Promise<{ ok: boolean; error?: string }> => ({ ok: true }));
 
 const NewsletterSchema = z.object({
@@ -61,5 +61,5 @@ const NewsletterSchema = z.object({
 });
 
 export const subscribeNewsletter = createServerFn({ method: "POST" })
-  .inputValidator((input) => NewsletterSchema.parse(input))
+  .validator((input) => NewsletterSchema.parse(input))
   .handler(async (): Promise<{ ok: boolean; error?: string }> => ({ ok: true }));
